@@ -26,7 +26,7 @@
  # Launcher Einstellungen
 Der Launcher verfügt zum derzeitigen Stand (0.9.2) über eine ziemlich übersichtliche Einstellung Sektion. Falls Wünsche diesbezüglich vorhanden sind, gibt es die Möglichkeit ein Feature Request anzufragen unter "[Issues](https://gitlab.com/TAINCERcs/salsv2/issues)"
 
-![New_Project__2_](uploads/f9193b8a6172ef5ee10e1cf1c8abeece/New_Project__2_.png)
+![](https://i.imgur.com/vk7Lj3D.png)
 
 ## ArmA Pfad
 Dies ist der Order, in dem sich die ArmA Installation befindet. Diese Option ist vermutlich bei den meisten schon belegt, da ArmA an dem Standard-Ort Installiert wurde. Wenn das Feld leer ist, wählt einfach euren benutzerdefinierten Ordner aus.
@@ -68,7 +68,7 @@ Zeigt die erweiterten Einstellungen an.
 
 # Erweitere ArmA Parameter
 
-![New_Project__3_](uploads/e17656d50ec26e21f41a60945c34d6b3/New_Project__3_.png)
+![](https://i.imgur.com/CqY3RFW.png)
 
 ## Keine Pause
 Lässt das Spiel weiterlaufen, auch wenn es vom Benutzer aus nicht im Fokus ist. Hiermit läuft das Spiel auch weiter, wenn es zum Beispiel im Hintergrund ist.
